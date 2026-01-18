@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "loans": "Loans",
+    "about": "About Us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "download": "Download App",
+    "services": "Services",
+    "testimonials": "Testimonials",
+    "media": "Media",
+    "bids": "Bids",
+    "aboutDecsi": "About DECSI",
+    "visionMissionValues": "Vision, Mission, Values",
+    "boardOfDirectors": "Board Of Directors",
+    "executiveManagement": "Executive Management",
+    "organizationalStructure": "Organizational Structure",
+    "founders": "Founders",
+    "departments": "Departments",
+    "announcements": "Announcements",
+    "reports": "Reports",
+    "creditServices": "Credit Services",
+    "savingDeposit": "Saving & Deposit Products",
+    "digitalTechnologies": "Digital Technologies",
+    "agentServices": "Agent Services"
+  },
+  "hero": {
+    "title": "The Perfect Bank & Microfinance for Your Business",
+    "subtitle": "Building Your Future with Dedebit Microfinance",
+    "cta": "Get Started",
+    "learnMore": "Learn More",
+    "trustedBy": "Trusted by over 500,000+ customers",
+    "yearsOfService": "15+ Years of Service",
+    "activeBranches": "50+ Active Branches"
+  },
+  "features": {
+    "title": "Our Services",
+    "subtitle": "Everything you need for modern banking",
+    "transfer": {
+      "title": "Instant Transfers",
+      "description": "Send money instantly to any bank account with just a few taps, no hassle with account details."
+    },
+    "airtime": {
+      "title": "Airtime & Data",
+      "description": "Purchase airtime and data bundles instantly for any network provider, anytime anywhere."
+    },
+    "bills": {
+      "title": "Bill Payments",
+      "description": "Pay all your utility bills, cable TV, and internet services instantly through our secure platform."
+    },
+    "account": {
+      "title": "Account Management",
+      "description": "View balances, track transactions, and manage your accounts in one secure location."
+    },
+    "statements": {
+      "title": "Statements",
+      "description": "Download detailed account statements with a single click for your records."
+    },
+    "security": {
+      "title": "Advanced Security",
+      "description": "We employ advanced encryption and two-factor authentication to safeguard your data."
+    },
+    "savings": {
+      "title": "Savings Accounts",
+      "description": "Save money efficiently with competitive interest rates and excellent customer service."
+    },
+    "mobile": {
+      "title": "Mobile Banking",
+      "description": "Access your account anywhere with our mobile app AdoPay."
+    }
+  },
+  "loans": {
+    "title": "Loan Products",
+    "subtitle": "Flexible financing solutions for every need",
+    "agricultural": "Agricultural Input Loans",
+    "medical": "Emergency Medical Loans",
+    "salary": "Employee Salary Advances",
+    "home": "Home Equipment Financing",
+    "education": "Education Loans",
+    "holiday": "Holiday Loans",
+    "asbeza": "Asbeza Loans",
+    "business": "Business Loans",
+    "personal": "Personal Loans",
+    "applyNow": "Apply Now",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "About DECSI",
+    "description": "DECSI (Dedebit Microfinance) operates as a leading bank and microfinance institution based in Ethiopia, providing comprehensive financial services to businesses and individuals.",
+    "ourStory": "Our Story",
+    "mission": "Our Mission",
+    "missionText": "To provide accessible, reliable, and innovative financial services that empower individuals and businesses to achieve their financial goals.",
+    "vision": "Our Vision",
+    "visionText": "To be the leading microfinance institution in Ethiopia, known for excellence in service delivery and customer satisfaction.",
+    "values": "Our Values",
+    "valuesText": "Integrity, customer focus, innovation, excellence, and commitment to financial inclusion for all."
+  },
+  "stats": {
+    "customers": "Active Customers",
+    "years": "Years of Service",
+    "uptime": "Uptime",
+    "branches": "Branches",
+    "loans": "Loans Disbursed",
+    "satisfaction": "Customer Satisfaction"
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Real experiences from our satisfied customers"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions",
+    "q1": "How do I open an account?",
+    "a1": "You can open an account by visiting any of our branches with a valid ID and proof of address, or download our mobile app to get started.",
+    "q2": "What are the transfer limits?",
+    "a2": "Transfer limits vary based on your account type. Standard accounts can transfer up to 100,000 ETB per day, while premium accounts have higher limits.",
+    "q3": "How secure is online banking?",
+    "a3": "We use bank-grade encryption and two-factor authentication to ensure your transactions and data are completely secure.",
+    "q4": "How long does loan approval take?",
+    "a4": "Most loan applications are processed within 3-5 business days. Business loans may take up to 7 days depending on the amount.",
+    "q5": "Can I apply for multiple loans?",
+    "a5": "Yes, you can apply for multiple loan products as long as you meet the eligibility criteria and have a good repayment history."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch with our team",
+    "name": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "message": "Your Message",
+    "send": "Send Message",
+    "address": "Address",
+    "addressText": "Mekelle, Tigray, Ethiopia",
+    "phone": "Phone",
+    "emailLabel": "Email",
+    "getInTouch": "Get In Touch"
+  },
+  "footer": {
+    "about": "About DECSI",
+    "aboutText": "Leading microfinance institution providing comprehensive banking services across Ethiopia.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "connect": "Connect With Us",
+    "rights": "All rights reserved.",
+    "newsletter": "Subscribe to our Newsletter",
+    "subscribeText": "Get updates and offers"
+  },
+  "download": {
+    "title": "Download AdoPay",
+    "subtitle": "Experience modern banking on your mobile device",
+    "bankingSimple": "Banking Made Simple",
+    "description": "Download the AdoPay mobile app and enjoy seamless banking services at your fingertips. Available for iOS and Android devices."
+  },
+  "cta": {
+    "ready": "Ready to Get Started?",
+    "openAccount": "Open Account Now",
+    "contactUs": "Contact Us"
+  }
+}
